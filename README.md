@@ -1,5 +1,5 @@
-# El Gerente Situacional: el juego / The Situational Manager: the game
+# Juegos Reddin / Reddin Games
 
 Play: https://robertorenz.github.io/reddingamification-play/
 
-Built files only. This is a game, not an assessment.
+Built files only. These are games, not assessments.
