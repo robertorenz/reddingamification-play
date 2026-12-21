@@ -1,4 +1,4 @@
-# El Gerente Situacional / The Situational Manager
+# El Gerente Situacional: el juego / The Situational Manager: the game
 
 Play: https://robertorenz.github.io/reddingamification-play/
 
