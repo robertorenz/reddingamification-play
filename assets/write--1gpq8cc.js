@@ -1,0 +1,1 @@
+var e=(e,t)=>({es:e,en:t}),t=(t,n,r,i)=>({q:e(t,n),a:e(r,i)}),n=(t,n,r,i,a,o)=>({style:t,fit:n,text:e(r,i),outcome:e(a,o)});export{n,e as r,t};
